@@ -20,12 +20,13 @@
   {%- endfor %}
 
   # Evaluate the presence of targeted formulas in the top file blueprint
-  {%- set ash_windows_in_top = false %}
+  {%- set ash = namespace(in_top=false) %}
   {%- for state in assigned_states %}
     {%- if state.startswith('ash-windows') %}
-      {%- set ash_windows_in_top = true %}
+      {%- set ash.in_top = true %}
     {%- endif %}
   {%- endfor %}
+  {%- set ash_windows_in_top = ash.in_top %}
 
   # Inspect runtime context options to distinguish run types
   {%- set current_fun = opts.get('fun', '') %}
