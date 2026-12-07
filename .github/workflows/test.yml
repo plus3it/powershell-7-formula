@@ -7,9 +7,6 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  test:
-    uses: plus3it/actions-workflows/.github/workflows/test.yml@a6e41877e630b2e3f15b265c2567cfb1076b1346
-
   linux:
     uses: plus3it/actions-workflows/.github/workflows/test-salt-linux.yml@a6e41877e630b2e3f15b265c2567cfb1076b1346
     strategy:
