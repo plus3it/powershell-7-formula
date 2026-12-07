@@ -17,7 +17,7 @@ jobs:
         salt_state:
           - powershell-7
         salt_pillar_root:
-          - ./tests/pillar/test-linux-main
+          - ./tests/pillar/powershell-7
     with:
       salt-os-version: ${{ matrix.os_version }}
       salt-state: ${{ matrix.salt_state }}
@@ -34,7 +34,7 @@ jobs:
         salt_state:
           - powershell-7
         salt_pillar_root:
-          - ./tests/pillar/test-powershell-7
+          - ./tests/pillar/powershell-7
     with:
       salt-os-version: ${{ matrix.os_version }}
       salt-state: ${{ matrix.salt_state }}
