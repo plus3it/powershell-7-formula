@@ -23,6 +23,5 @@ values:
     repo_rpm_uri: 'https://packages.microsoft.com/config/rhel/8/packages-microsoft-prod.rpm'
     {%- elif salt['grains.get']('osmajorrelease') | int == 9 %}
     repo_rpm_uri: 'https://packages.microsoft.com/config/rhel/9/packages-microsoft-prod.rpm'
-    {%- else %}
     {%- endif %}
 ...
