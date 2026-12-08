@@ -29,7 +29,13 @@
   {%- endif %}
 {%- endif %}
 
-{%- if powershell_download_uri and not powershell_version %}
+{%- if not powershell_download_uri %}
+
+Fail When The Latest Release Lookup Fails:
+  test.fail_without_changes:
+    - name: 'Could not get the latest PowerShell release from the GitHub API. Set "version" and "download_uri" in the pillar.'
+
+{%- elif not powershell_version %}
 
 Enforce Explicit Version Contract:
   test.fail_without_changes:

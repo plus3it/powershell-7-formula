@@ -1,9 +1,6 @@
 # -*- coding: utf-8 -*-
 # vim: ft=sls
 
-{#- Get the `tplroot` from `tpldir` #}
-{%- set tplroot = tpldir.split('/')[0] %}
-
 include:
 {%- if grains.kernel == "Linux" %}
   - powershell-7.package.lin_install
